@@ -63,6 +63,7 @@ python bot.py
 | `!break`    | Starts a short 5-minute break       |
 | `!motivate` | Sends a random motivational message |
 | `!help`     | Lists all available commands        |
+| `!stats`    | Shows your study progress.          |
 
 ---
 
